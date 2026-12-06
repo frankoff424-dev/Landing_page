@@ -11,7 +11,7 @@ body {
 }
 
 .banner {
-    height: 370px;
+    height: 410px;
     border-radius: 10px;
 }
 
@@ -24,11 +24,12 @@ body {
 
 .header-content {
     width: 350px;
+    padding-bottom: 20px;
 }
 
 .header-nav {
     display: flex;
-    gap: 730px;
+    gap: 850px;
     margin-top: 20px;
 }
 
@@ -44,7 +45,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 10px;
+    gap: 40px;
 }
 
 a {
