@@ -11,6 +11,7 @@ body {
 }
 
 .banner {
+    display: flex;
     height: 410px;
     border-radius: 10px;
 }
@@ -24,7 +25,6 @@ body {
 
 .header-content {
     width: 350px;
-    padding-bottom: 20px;
 }
 
 .header-nav {
